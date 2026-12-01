@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alphanor Studio — Crafted Mobile Apps &amp; Interactive Worlds</title>
+  <meta name="description" content="Alphanor Studio is an independent mobile software studio building Alfaz and Ludo Clans with warm editorial craft, offline-first architecture, and tactile motion." />
+  <meta name="theme-color" content="#FAF7F2" />
+  <link rel="icon" type="image/png" href="assets/alphanor_icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-grid" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav-wrap" id="navbar">
+    <nav class="nav container" aria-label="Primary">
+      <a href="#top" class="brand">
+        <img src="assets/alphanor_icon.png" alt="Alphanor Studio Compass Emblem" class="brand-logo-img" />
+        <span class="brand-text">ALPHANOR <span class="brand-sub">STUDIO</span></span>
+      </a>
+
+      <div class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#craft">Craft</a>
+        <a href="#contact">Contact</a>
+        <a href="https://alfaz.alphanor.tech" class="nav-cta" target="_blank" rel="noopener">
+          Explore Alfaz
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Luminous Full-Bleed Editorial Hero -->
+    <section class="hero-band">
+      <div class="hero-bg-media" aria-hidden="true">
+        <img src="assets/hero-bg.jpg" alt="" class="hero-bg-img" />
+        <div class="hero-bg-scrim"></div>
+      </div>
+
+      <!-- Flowing Architectural SVG Ribbon Backdrop -->
+      <svg class="hero-ribbon-svg" viewBox="0 0 1440 620" fill="none" preserveAspectRatio="none" aria-hidden="true">
+        <path class="ribbon-path ribbon-path-1" d="M-40 480C260 390 460 540 760 410C1060 280 1220 120 1490 160" stroke="url(#studioRibbon)" stroke-width="1.4"/>
+        <path class="ribbon-path ribbon-path-2" d="M-40 530C310 440 520 570 840 440C1140 310 1290 180 1490 215" stroke="rgba(26,150,232,0.22)" stroke-width="1" stroke-dasharray="5 7"/>
+        <defs>
+          <linearGradient id="studioRibbon" x1="0" y1="480" x2="1440" y2="160" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="rgba(26,150,232,0.08)"/>
+            <stop offset="50%" stop-color="rgba(180,123,43,0.45)"/>
+            <stop offset="100%" stop-color="rgba(26,150,232,0.24)"/>
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <div class="hero container">
+        <div class="hero-copy reveal">
+          <div class="status-line">
+            <span class="status-dot"></span>
+            <span class="mono-label">INDEPENDENT MOBILE STUDIO · EST. INDIA</span>
+          </div>
+
+          <h1 class="hero-title">
+            Software built with
+            <span class="serif-accent">luminous craft</span>
+            and quiet precision.
+          </h1>
+
+          <p class="hero-subtitle">
+            Alphanor Studio designs and ships focused Android worlds on Google Play—from
+            serene literary sanctuaries like <strong>Alfaz</strong> to tactical
+            3D tabletop arenas like <strong>Ludo Clans</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#products" class="btn-primary">
+              Explore Our Apps
+              <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M8 3.5V12.5M8 12.5L4 8.5M8 12.5L12 8.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="https://alfaz.alphanor.tech" class="btn-secondary" target="_blank" rel="noopener">
+              Visit alfaz.alphanor.tech
+            </a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <span class="metric-value">02</span>
+              <span class="metric-label">Live Google Play Titles</span>
+            </div>
+            <div class="metric-sep"></div>
+            <div class="metric">
+              <span class="metric-value">Offline-First</span>
+              <span class="metric-label">Core Architecture</span>
+            </div>
+            <div class="metric-sep"></div>
+            <div class="metric">
+              <span class="metric-value">60 fps</span>
+              <span class="metric-label">Tactile Motion</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Animated Compass Astrolabe + Authentic Product Specimen Cards -->
+        <div class="hero-visual reveal" style="--delay: 120ms">
+          <div class="studio-stage">
+            <svg class="stage-orbit" viewBox="0 0 440 440" fill="none" aria-hidden="true">
+              <circle class="orbit-ring-outer" cx="220" cy="220" r="196" stroke="rgba(26,49,66,0.14)" stroke-dasharray="4 7"/>
+              <circle class="orbit-ring-mid" cx="220" cy="220" r="148" stroke="rgba(26,150,232,0.34)" stroke-width="1.1"/>
+              <circle class="orbit-ring-inner" cx="220" cy="220" r="96" stroke="rgba(180,123,43,0.30)" stroke-dasharray="2 5"/>
+              <line x1="220" y1="16" x2="220" y2="424" stroke="rgba(26,49,66,0.06)"/>
+              <line x1="16" y1="220" x2="424" y2="220" stroke="rgba(26,49,66,0.06)"/>
+              <g class="orbit-node">
+                <circle cx="220" cy="72" r="5.5" fill="#1A96E8"/>
+                <circle cx="220" cy="72" r="10" stroke="rgba(26,150,232,0.35)" stroke-width="1"/>
+              </g>
+              <g class="orbit-node-reverse">
+                <circle cx="220" cy="24" r="4" fill="#B47B2B"/>
+              </g>
+            </svg>
+
+            <!-- Interactive Alfaz Couplet Specimen -->
+            <div class="stage-card stage-card-alfaz" data-tilt>
+              <div class="stage-card-head">
+                <div class="specimen-brand">
+                  <img src="assets/alfaz_icon.png" alt="Alfaz" class="specimen-app-icon" />
+                  <span class="ceramic-tag">ALFAZ · LIVE</span>
+                </div>
+                <div class="stage-card-tools">
+                  <div class="waveform" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span>
+                  </div>
+                  <button type="button" class="micro-switch" id="cycleCouplet" title="Next couplet" aria-label="Show next couplet">
+                    <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path d="M13 8A5 5 0 1 1 11.5 4.5M13 2.5V5.5H10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              <p class="specimen-verse" id="coupletText">
+                “Hazaaron khwahishen aisi<br />ke har khwahish pe dam nikle”
+              </p>
+              <div class="stage-card-foot">
+                <span id="coupletAuthor">— Mirza Ghalib</span>
+                <span class="mono-dim">307+ VERSES</span>
+              </div>
+            </div>
+
+            <!-- Interactive Ludo Clans Tabletop Specimen -->
+            <div class="stage-card stage-card-ludo" data-tilt>
+              <div class="stage-card-head">
+                <div class="specimen-brand">
+                  <img src="assets/ludo_icon.png" alt="Ludo Clans" class="specimen-app-icon" />
+                  <span class="ceramic-tag ceramic-tag-dark">LUDO CLANS</span>
+                </div>
+                <span class="status-inline">
+                  <span class="status-dot"></span>
+                  <span class="mono-label-dark">GOOGLE PLAY</span>
+                </span>
+              </div>
+
+              <div class="ludo-board-row">
+                <div class="ludo-mini-arena">
+                  <img src="assets/ludo_arena.jpg" alt="15x15 Sandstone Battle Arena" class="ludo-arena-thumb" />
+                  <img src="assets/clan_knight.png" alt="Cyber Knight Figurine" class="ludo-knight-float" />
+                </div>
+
+                <button type="button" class="dice-widget" id="rollDice" title="Roll tactile die" aria-label="Roll Ludo Clans die">
+                  <svg class="dice-svg" id="diceSvg" viewBox="0 0 44 44" fill="none">
+                    <rect x="2" y="2" width="40" height="40" rx="10" fill="#FAF7F2" stroke="#D4AF37" stroke-width="1.5"/>
+                    <g id="dicePips" fill="#161412">
+                      <circle cx="14" cy="14" r="2.6"/>
+                      <circle cx="30" cy="14" r="2.6"/>
+                      <circle cx="22" cy="22" r="2.6" fill="#B47B2B"/>
+                      <circle cx="14" cy="30" r="2.6"/>
+                      <circle cx="30" cy="30" r="2.6"/>
+                    </g>
+                  </svg>
+                  <span class="dice-caption">TAP DIE</span>
+                </button>
+              </div>
+
+              <div class="stage-card-foot">
+                <span>16 Clan Figurines · 3D Dice</span>
+                <span class="mono-dim">DUAL ARENAS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Studio Principles Architectural Ticker -->
+    <div class="ticker-wrap" aria-hidden="true">
+      <div class="ticker-track">
+        <span>OFFLINE-FIRST ARCHITECTURE</span>
+        <span class="ticker-dot"></span>
+        <span>60FPS TACTILE MOTION</span>
+        <span class="ticker-dot"></span>
+        <span>ZERO VISUAL NOISE</span>
+        <span class="ticker-dot"></span>
+        <span>PRIVATE APPDATA VAULTS</span>
+        <span class="ticker-dot"></span>
+        <span>CRAFTED IN INDIA</span>
+        <span class="ticker-dot"></span>
+        <span>OFFLINE-FIRST ARCHITECTURE</span>
+        <span class="ticker-dot"></span>
+        <span>60FPS TACTILE MOTION</span>
+        <span class="ticker-dot"></span>
+        <span>ZERO VISUAL NOISE</span>
+        <span class="ticker-dot"></span>
+        <span>PRIVATE APPDATA VAULTS</span>
+        <span class="ticker-dot"></span>
+        <span>CRAFTED IN INDIA</span>
+      </div>
+    </div>
+
+    <!-- Products Section with Real Official Banners, Icons & Figurines -->
+    <section id="products" class="section container">
+      <div class="section-head reveal">
+        <span class="mono-label">OUR FLAGSHIP PRODUCTS</span>
+        <h2>Two live worlds. One standard of craft.</h2>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Product 1: Alfaz -->
+        <article class="product-card reveal" data-tilt>
+          <div class="product-banner">
+            <img src="assets/alfaz_banner.jpg" alt="Alfaz — Kinetic Poetry, Master Recitations & Story Studio" class="product-banner-img" loading="lazy" />
+            <div class="product-banner-scrim"></div>
+            <div class="product-banner-overlay">
+              <span class="ceramic-tag">
+                <span class="status-dot"></span>
+                LIVE · GOOGLE PLAY
+              </span>
+              <img src="assets/alfaz_icon.png" alt="Alfaz App Icon" class="product-real-icon" />
+            </div>
+          </div>
+
+          <div class="product-body">
+            <h3>Alfaz</h3>
+            <p class="product-tagline">Kinetic Poetry, Master Recitations &amp; Story Studio</p>
+            <p class="product-desc">
+              Classical Urdu shayari, Hindi kavita, and Stoic world literature presented as a
+              serene vertical reader—complete with studio voice recitations, ambient soundscapes,
+              and a 24-hour Live Arena.
+            </p>
+
+            <ul class="feature-list">
+              <li><strong>307+ canonical verses</strong> across 11 visual reading atmospheres</li>
+              <li>24-hour Live Arena, Daily 30 Archive &amp; Weekly Hall of Fame</li>
+              <li>Poet Studio with 4K / 1080×1920 image &amp; audio-reel export</li>
+              <li>100% offline-first with private Google Drive AppData vault</li>
+            </ul>
+
+            <div class="product-footer">
+              <div class="footer-btn-group">
+                <a href="https://alfaz.alphanor.tech" class="btn-primary btn-sm" target="_blank" rel="noopener">
+                  Website
+                  <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=com.alfaz.app" class="btn-secondary btn-sm" target="_blank" rel="noopener">
+                  Google Play
+                </a>
+              </div>
+              <a href="https://alfaz.alphanor.tech/privacy" class="text-link" target="_blank" rel="noopener">
+                Privacy Policy
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 2: Ludo Clans -->
+        <article class="product-card reveal" style="--delay: 100ms" data-tilt>
+          <div class="product-banner">
+            <img src="assets/ludo_banner.jpg" alt="Ludo Clans — The Master Tactical Tabletop Game" class="product-banner-img" loading="lazy" />
+            <div class="product-banner-scrim"></div>
+            <div class="product-banner-overlay">
+              <span class="ceramic-tag">
+                <span class="status-dot"></span>
+                LIVE · GOOGLE PLAY
+              </span>
+              <img src="assets/ludo_icon.png" alt="Ludo Clans Medallion Icon" class="product-real-icon" />
+            </div>
+          </div>
+
+          <div class="product-body">
+            <h3>Ludo Clans</h3>
+            <p class="product-tagline">The Master Tactical Tabletop Battle of Strategy &amp; Fortune</p>
+            <p class="product-desc">
+              Command 16 tactical clan figurines with passive perks across two physical tabletop
+              battlegrounds—featuring true 3D physics dice and crisp offline Pass &amp; Play.
+            </p>
+
+            <!-- Authentic 4-Faction Clan Figurine Strip -->
+            <div class="clan-strip" aria-label="4 Ludo Clans Factions">
+              <div class="clan-chip" title="Cyber Knights">
+                <img src="assets/clan_knight.png" alt="Cyber Knight" />
+                <span>Knights</span>
+              </div>
+              <div class="clan-chip" title="Emerald Drakes">
+                <img src="assets/clan_dragon.png" alt="Emerald Drake" />
+                <span>Drakes</span>
+              </div>
+              <div class="clan-chip" title="Storm Shinobi">
+                <img src="assets/clan_shinobi.png" alt="Storm Shinobi" />
+                <span>Shinobi</span>
+              </div>
+              <div class="clan-chip" title="Crystal Royalty">
+                <img src="assets/clan_royalty.png" alt="Crystal Royalty" />
+                <span>Royalty</span>
+              </div>
+            </div>
+
+            <ul class="feature-list">
+              <li><strong>16 tactical clan figurines</strong> across 4 distinct factions</li>
+              <li>Dual Arenas: 15×15 Battle Arena &amp; 100-Tile Snakes &amp; Ladders</li>
+              <li>True 3D physics dice &amp; fast offline Pass &amp; Play matches</li>
+              <li>Handcrafted sandstone, palace &amp; crystal tabletop boards</li>
+            </ul>
+
+            <div class="product-footer">
+              <div class="footer-btn-group">
+                <a href="https://ludo-clans-website.vercel.app/" class="btn-primary btn-sm" target="_blank" rel="noopener">
+                  Website
+                  <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+                <a href="https://play.google.com/store/apps/details?id=com.ludoclans.game" class="btn-secondary btn-sm" target="_blank" rel="noopener">
+                  Google Play
+                </a>
+              </div>
+              <a href="https://ludo-clans-website.vercel.app/privacy.html" class="text-link" target="_blank" rel="noopener">
+                Privacy Policy
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Studio Engineering Craft -->
+    <section id="craft" class="craft-band">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-label">HOW WE BUILD</span>
+          <h2>Engineered for longevity, not noise.</h2>
+        </div>
+
+        <div class="craft-grid">
+          <div class="craft-card reveal">
+            <div class="craft-icon">
+              <svg viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <rect x="3.5" y="4.5" width="21" height="19" rx="4" stroke="#1A96E8" stroke-width="1.6"/>
+                <path d="M8.5 11H19.5M8.5 16H15" stroke="#1A3142" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3>Offline-First Core</h3>
+            <p>
+              Local storage is our primary source of truth. Libraries, drafts, and tabletop sessions
+              load instantaneously—even with zero network connectivity.
+            </p>
+          </div>
+
+          <div class="craft-card reveal" style="--delay: 80ms">
+            <div class="craft-icon">
+              <svg viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <circle cx="14" cy="14" r="9.5" stroke="#B47B2B" stroke-width="1.6"/>
+                <path d="M14 9V14L17.5 16.2" stroke="#1A3142" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Tactile Restraint</h3>
+            <p>
+              Every button, scroll transition, and physics roll is tuned with spring curves and
+              haptic restraint—eliminating clutter and visual fatigue.
+            </p>
+          </div>
+
+          <div class="craft-card reveal" style="--delay: 160ms">
+            <div class="craft-icon">
+              <svg viewBox="0 0 28 28" fill="none" aria-hidden="true">
+                <path d="M14 3.5L22.5 7V13.8C22.5 18.8 18.8 23.1 14 24.5C9.2 23.1 5.5 18.8 5.5 13.8V7L14 3.5Z" stroke="#0F766E" stroke-width="1.6" stroke-linejoin="round"/>
+                <path d="M10.5 14L13 16.5L18 11.5" stroke="#1A3142" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3>Privacy by Design</h3>
+            <p>
+              Minimal permissions, optional anonymous exploration, and private app-scoped backups so
+              creative work always stays under user control.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <div class="contact-panel reveal">
+        <div class="contact-copy">
+          <span class="mono-label">GET IN TOUCH</span>
+          <h2>Building something together?</h2>
+          <p>
+            Reach out for partnerships, press kits, Google Play inquiries, or support for
+            Alfaz and Ludo Clans.
+          </p>
+        </div>
+
+        <div class="contact-actions">
+          <a href="mailto:alfazapp@duck.com" class="btn-primary">
+            alfazapp@duck.com
+          </a>
+          <a href="https://alfaz.alphanor.tech" class="btn-secondary" target="_blank" rel="noopener">
+            Alfaz Web Portal
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <div class="footer-left">
+      <div class="footer-brand-row">
+        <img src="assets/alphanor_icon.png" alt="" class="footer-logo-mini" />
+        <span class="brand-text">ALPHANOR <span class="brand-sub">STUDIO</span></span>
+      </div>
+      <span class="mono-dim">© <span id="year">2026</span> Alphanor Studio. All rights reserved.</span>
+    </div>
+    <div class="footer-links">
+      <a href="https://alfaz.alphanor.tech" target="_blank" rel="noopener">Alfaz</a>
+      <a href="https://ludo-clans-website.vercel.app/" target="_blank" rel="noopener">Ludo Clans</a>
+      <a href="https://alfaz.alphanor.tech/privacy" target="_blank" rel="noopener">Alfaz Privacy</a>
+      <a href="https://ludo-clans-website.vercel.app/privacy.html" target="_blank" rel="noopener">Ludo Clans Privacy</a>
+      <a href="mailto:alfazapp@duck.com">Support</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
