@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — FitMyDoc | Alphanor Studio</title>
+  <meta name="description" content="Privacy Policy for FitMyDoc: Passport &amp; Exam Fit by Alphanor Studio." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://alphanor.tech/privacy/fitmydoc" />
+  <link rel="icon" type="image/png" href="../assets/alphanor_icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .policy-main { max-width: 760px; margin: 0 auto; padding: 120px 24px 80px; }
+    .policy-kicker { font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.65; margin-bottom: 12px; }
+    .policy-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.2rem, 5vw, 3.2rem); line-height: 1.1; margin: 0 0 12px; }
+    .policy-meta { font-family: 'JetBrains Mono', monospace; font-size: 13px; opacity: 0.7; margin-bottom: 40px; }
+    .policy-card { background: rgba(255, 255, 255, 0.72); border: 1px solid rgba(20, 23, 31, 0.1); border-radius: 18px; padding: 32px; }
+    .policy-card h2 { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; margin: 28px 0 10px; }
+    .policy-card h2:first-child { margin-top: 0; }
+    .policy-card p, .policy-card li { font-family: 'Inter', sans-serif; font-size: 15px; line-height: 1.7; opacity: 0.88; }
+    .policy-card ul { padding-left: 20px; margin: 10px 0; }
+    .policy-back { display: inline-block; margin-top: 28px; font-family: 'Inter', sans-serif; font-size: 14px; font-weight: 600; text-decoration: none; color: inherit; opacity: 0.75; }
+    .policy-back:hover { opacity: 1; }
+  </style>
+</head>
+<body>
+  <header class="nav-wrap" id="navbar">
+    <nav class="nav container" aria-label="Primary">
+      <a href="../" class="brand">
+        <img src="../assets/alphanor_icon.png" alt="Alphanor Studio" class="brand-logo-img" />
+        <span class="brand-text">ALPHANOR <span class="brand-sub">STUDIO</span></span>
+      </a>
+    </nav>
+  </header>
+
+  <main class="policy-main">
+    <div class="policy-kicker">Alphanor Studio · Legal</div>
+    <h1 class="policy-title">FitMyDoc Privacy Policy</h1>
+    <div class="policy-meta">Effective Date: December 25, 2026 · Package: com.alphanor.fitmydoc</div>
+
+    <article class="policy-card">
+      <h2>1. Overview</h2>
+      <p>
+        <strong>FitMyDoc: Passport &amp; Exam Fit</strong> is developed by <strong>Alphanor Studio</strong>. FitMyDoc is designed to process your photos, signatures, and documents <strong>100% locally on your device</strong>. We do not upload, store, sell, or share your images or personal information with any server.
+      </p>
+
+      <h2>2. On-Device Image Processing &amp; EXIF Removal</h2>
+      <ul>
+        <li>All resizing, cropping, compression to target KB, and (in future studio releases) background removal or signature cleanup execute entirely on your phone.</li>
+        <li>When you save an exported JPEG, FitMyDoc re-encodes the image to strip original camera and location EXIF metadata by default to protect your privacy.</li>
+        <li>Recent export history is stored only inside app-private local storage on your device and can be cleared at any time from the History tab.</li>
+      </ul>
+
+      <h2>3. Permissions &amp; Photo Access</h2>
+      <ul>
+        <li><strong>Android Photo Picker:</strong> FitMyDoc uses the system Photo Picker on modern Android versions, so only the specific image you choose is shared with the app—no broad gallery or storage permission is requested on Android 13+.</li>
+        <li><strong>Legacy Save Support:</strong> On Android 7.0–9.0 (API 24–28), <code>WRITE_EXTERNAL_STORAGE</code> (<code>maxSdkVersion="28"</code>) is used solely to save resized JPEGs to your <code>Pictures/FitMyDoc</code> folder.</li>
+        <li><strong>No Sensitive Permissions:</strong> FitMyDoc never requests Location, Contacts, Microphone, SMS, or Call Logs. (Camera access, if introduced in a future studio release, will be requested only when you actively choose to take a photo.)</li>
+      </ul>
+
+      <h2>4. Third-Party SDKs &amp; Future Monetization</h2>
+      <p>
+        The current Closed Testing release does <strong>not</strong> include advertising or third-party tracking SDKs and does not require an account or sign-in. If future production updates introduce optional voluntary rewarded ads (with Google UMP GDPR consent) or optional in-app purchases, this Privacy Policy and the Google Play Data Safety disclosure will be updated prior to release.
+      </p>
+
+      <h2>5. Unofficial Guide Disclaimer</h2>
+      <p>
+        FitMyDoc is an independent utility and is <strong>not affiliated with, endorsed by, or sponsored by</strong> any government agency, passport authority, or examination board. Dimension and file-size presets are provided as convenience guides—always verify current requirements on the official application portal before submitting.
+      </p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        FitMyDoc is a general productivity utility and does not knowingly collect personal information from children under 13.
+      </p>
+
+      <h2>7. Updates &amp; Contact</h2>
+      <p>
+        We may update this Privacy Policy as new features roll out. Questions, feedback, or privacy requests? Contact <a href="mailto:support@alphanor.tech">support@alphanor.tech</a>.
+      </p>
+    </article>
+
+    <a href="../" class="policy-back">&larr; Back to Alphanor Studio</a>
+  </main>
+</body>
+</html>
+
